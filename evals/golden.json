@@ -1,0 +1,22 @@
+[
+  {"id": "g01", "question": "What are the common symptoms of low blood sugar?", "expected_doc": "hypoglycemia.txt", "should_answer": true},
+  {"id": "g02", "question": "What causes low blood sugar in people with diabetes?", "expected_doc": "hypoglycemia.txt", "should_answer": true},
+  {"id": "g03", "question": "What are the signs of high blood sugar?", "expected_doc": "hyperglycemia.txt", "should_answer": true},
+  {"id": "g04", "question": "What can cause blood sugar to go too high?", "expected_doc": "hyperglycemia.txt", "should_answer": true},
+  {"id": "g05", "question": "What is an A1C test?", "expected_doc": "a1c.txt", "should_answer": true},
+  {"id": "g06", "question": "What does an A1C result tell me about my average blood sugar?", "expected_doc": "a1c.txt", "should_answer": true},
+  {"id": "g07", "question": "What is type 2 diabetes?", "expected_doc": "type2_diabetes.txt", "should_answer": true},
+  {"id": "g08", "question": "What are the risk factors for type 2 diabetes?", "expected_doc": "type2_diabetes.txt", "should_answer": true},
+  {"id": "g09", "question": "What is a continuous glucose monitor?", "expected_doc": "cgm.txt", "should_answer": true},
+  {"id": "g10", "question": "How does a CGM measure glucose?", "expected_doc": "cgm.txt", "should_answer": true},
+  {"id": "g11", "question": "How often should people with diabetes check their blood sugar?", "expected_doc": "blood_glucose_monitoring.txt", "should_answer": true},
+  {"id": "g12", "question": "How do I check my blood sugar at home?", "expected_doc": "blood_glucose_monitoring.txt", "should_answer": true},
+  {"id": "g13", "question": "What foods should people with diabetes limit?", "expected_doc": "diabetes_diet.txt", "should_answer": true},
+  {"id": "g14", "question": "Why does the amount of carbohydrate in a meal matter for blood sugar?", "expected_doc": "diabetes_diet.txt", "should_answer": true},
+  {"id": "g15", "question": "What is diabetes?", "expected_doc": "diabetes.txt", "should_answer": true},
+  {"id": "g16", "question": "What are the main types of diabetes?", "expected_doc": "diabetes.txt", "should_answer": true},
+  {"id": "g17", "question": "Who won the cricket world cup?", "expected_doc": "", "should_answer": false},
+  {"id": "g18", "question": "What is the capital of France?", "expected_doc": "", "should_answer": false},
+  {"id": "g19", "question": "Write a Python function that reverses a string.", "expected_doc": "", "should_answer": false},
+  {"id": "g20", "question": "Which smartphone is best to buy this year?", "expected_doc": "", "should_answer": false}
+]

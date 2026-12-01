@@ -1,0 +1,11 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+pytest
+python-dotenv
+langchain-core
+langchain-google-genai
+# Only if PROVIDER=openai: langchain-openai
+streamlit
+# Only if you use Postgres (optional): psycopg[binary]
